@@ -1,0 +1,28 @@
+{
+  "timeSeries": [
+    {
+      "validTime": "2026-08-13T07:00:00Z",
+      "parameters": [
+        { "name": "t", "values": [15.8] },
+        { "name": "ws", "values": [4.1] },
+        { "name": "wd", "values": [200] },
+        { "name": "r", "values": [75] },
+        { "name": "msl", "values": [1011.8] },
+        { "name": "pmean", "values": [0.0] },
+        { "name": "Wsymb2", "values": [3] }
+      ]
+    },
+    {
+      "validTime": "2026-08-13T08:00:00Z",
+      "parameters": [
+        { "name": "t", "values": [16.9] },
+        { "name": "ws", "values": [4.6] },
+        { "name": "wd", "values": [205] },
+        { "name": "r", "values": [70] },
+        { "name": "msl", "values": [1011.5] },
+        { "name": "pmean", "values": [0.3] },
+        { "name": "Wsymb2", "values": [8] }
+      ]
+    }
+  ]
+}
